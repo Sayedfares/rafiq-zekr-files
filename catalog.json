@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "tafsir-muyassar",
+      "title": "التفسير الميسر",
+      "group": "tafsir",
+      "kind": "book",
+      "url": "https://raw.githubusercontent.com/Sayedfares/tasmee3_books/main/ar-tafsir-muyassar.json",
+      "bytes": 2373018
+    },
+    {
+      "id": "irab-muyassar",
+      "title": "الإعراب الميسر",
+      "group": "irab",
+      "kind": "book",
+      "url": "https://raw.githubusercontent.com/Sayedfares/tasmee3_books/main/al-i-rab-al-muyassar.json",
+      "bytes": 9830274
+    },
+    {
+      "id": "irab-darwish",
+      "title": "إعراب القرآن للدرويش",
+      "group": "irab",
+      "kind": "book",
+      "url": "https://raw.githubusercontent.com/Sayedfares/tasmee3_books/main/i-rab-al-quran-li-al-darwish.json",
+      "bytes": 11720676
+    },
+    {
+      "id": "mushaf-pages",
+      "title": "صفحات المصحف",
+      "group": "mushaf",
+      "kind": "pages",
+      "url": "https://sayedfares.github.io/tasmee3/mushaf/ligature-basd-svg/{page}.svg",
+      "pages": 604,
+      "bytes": 398232538
+    }
+  ]
+}
